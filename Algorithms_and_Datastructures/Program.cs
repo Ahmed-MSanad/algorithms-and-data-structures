@@ -10,7 +10,8 @@
             // BubbleSort.Run();
             // SelectionSort.Run();
             // HeapSort.Run();
-            QuickSort.Run();
+            // QuickSort.Run();
+            Console.WriteLine($"KMP Result: {KMP.Run("ABABDABACDABABCABAB", "ABABCABAB")}"); // Output: 10
         }
     }
 }
