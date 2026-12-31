@@ -16,6 +16,7 @@
 	<Compile Include="..\algorithms\sorting\heap-sort\csharp\HeapSort.cs" Link="algorithms\sorting\heap-sort\csharp\HeapSort.cs" />
 	<Compile Include="..\algorithms\sorting\quick-sort\csharp\QuickSort.cs" Link="algorithms\sorting\quick-sort\csharp\QuickSort.cs" />
 	<Compile Include="..\algorithms\string\kmp\KMP.cs" Link="algorithms\string\kmp\KMP.cs" />
+	<Compile Include="..\data-structures\binary-tree\csharp\BinaryTree.cs" Link="data-structures\binary-tree\csharp\BinaryTree.cs" />
 </ItemGroup>
 
 </Project>
